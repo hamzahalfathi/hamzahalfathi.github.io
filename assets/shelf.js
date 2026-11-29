@@ -295,7 +295,7 @@
   function paintCont() {
     const row = $("contRow"); row.innerHTML = "";
     const list = books.map((b) => ({ b, p: parseInt(store.get("pos:" + b.file) || "0", 10), t: parseInt(store.get("last:" + b.file) || "0", 10) })).filter((x) => x.p > 1 && x.t > 0).sort((a, z) => z.t - a.t).slice(0, 6);
-    $("cont").hidden = !list.length;
+    $("cont").hidden = !list.length; $("navCont").hidden = !list.length;
     list.forEach(({ b, p }) => {
       const a = el("a", "cont-card"); a.href = readerUrl(b);
       const img = new Image(); img.alt = ""; img.src = b.cover || ""; img.loading = "lazy";

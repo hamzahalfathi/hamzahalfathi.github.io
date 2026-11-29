@@ -30,7 +30,7 @@
 <script>try{var _t=localStorage.getItem("lib-theme:"+location.pathname.replace(/[^/]*$/,""));if(_t){var _s=document.getElementById("lib-theme")||document.createElement("style");_s.id="lib-theme";_s.textContent=_t;if(!_s.parentNode)document.head.appendChild(_s)}}catch(e){}</script>
 <link rel="stylesheet" href="assets/style.css?v=54">
 <link rel="stylesheet" href="assets/home.css?v=55">
-<link rel="stylesheet" href="assets/shelf.css?v=9">
+<link rel="stylesheet" href="assets/shelf.css?v=10">
 <!-- PWA:START (يُولَّد تلقائياً: python3 tools/pwa.py) -->
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -55,7 +55,7 @@
     </a>
     <nav class="nav" aria-label="التنقل الرئيسي">
       <a href="#library">خزانة الكتب</a>
-      <a href="#cont" id="navCont">على مكتبك</a>
+      <a href="#cont" id="navCont" hidden>تابع القراءة</a>
     </nav>
     <button class="tb-search" id="tbSearch" aria-label="البحث عن كتاب"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
   </div>
@@ -117,7 +117,7 @@
 
 <section class="desk" id="cont" hidden aria-labelledby="contH">
   <div class="wrap">
-    <div class="bc-head"><div><div class="bc-kicker">محفوظ في جهازك</div><h2 id="contH">على مكتبك</h2><p>الكتب التي بدأت قراءتها، من حيث توقفت.</p></div></div>
+    <div class="bc-head"><div><div class="bc-kicker">على مكتبك</div><h2 id="contH">تابع القراءة</h2><p>الكتب التي بدأت قراءتها، تكمل من حيث توقفت.</p></div></div>
     <div class="cont-row" id="contRow"></div>
   </div>
 </section>
@@ -209,6 +209,6 @@
 </div>
 <div class="toast2" id="toast2" role="status" aria-live="polite"></div>
 <script src="assets/common.js?v=52"></script>
-<script src="assets/shelf.js?v=9"></script>
+<script src="assets/shelf.js?v=10"></script>
 </body>
 </html>

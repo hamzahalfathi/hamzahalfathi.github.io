@@ -289,3 +289,4 @@ body.bc-home{ background:var(--t-bg); }
 .back-all{ display:inline-flex; align-items:center; gap:4px; margin-top:8px; border:0; background:transparent; color:var(--t-primary); font:inherit; font-size:14px; font-weight:700; cursor:pointer; padding:6px 2px; }
 .back-all svg{ width:17px; height:17px; }
 .back-all[hidden]{ display:none; }
+.desk, #soon{ scroll-margin-top:calc(var(--tb-h,60px) + 12px); }
