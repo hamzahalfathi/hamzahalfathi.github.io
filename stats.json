@@ -1,8 +1,29 @@
 {
- "updated": "2026-11-29T13:06Z",
- "total": 0,
- "last28": 0,
- "countries": [],
+ "updated": "2026-11-29T14:13Z",
+ "total": 18,
+ "last28": 18,
+ "countries": [
+  {
+   "code": "SA",
+   "name": "Saudi Arabia",
+   "count": 15
+  },
+  {
+   "code": "AM",
+   "name": "Armenia",
+   "count": 1
+  },
+  {
+   "code": "BY",
+   "name": "Belarus",
+   "count": 1
+  },
+  {
+   "code": "CA",
+   "name": "Canada",
+   "count": 1
+  }
+ ],
  "daily": [
   [
    "2026-09-01",
@@ -362,10 +383,48 @@
   ],
   [
    "2026-11-29",
-   0
+   18
   ]
  ],
- "pages": [],
- "refs": [],
- "sizes": []
+ "pages": [
+  {
+   "path": "/book/b07",
+   "count": 3
+  },
+  {
+   "path": "/book/b02",
+   "count": 1
+  },
+  {
+   "path": "/book/b12",
+   "count": 1
+  },
+  {
+   "path": "/book/b17",
+   "count": 1
+  },
+  {
+   "path": "/book/b10",
+   "count": 1
+  }
+ ],
+ "refs": [
+  {
+   "id": "",
+   "name": "",
+   "count": 10
+  }
+ ],
+ "sizes": [
+  {
+   "id": "phone",
+   "name": "",
+   "count": 15
+  },
+  {
+   "id": "desktop",
+   "name": "",
+   "count": 3
+  }
+ ]
 }
