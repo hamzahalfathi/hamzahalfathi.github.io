@@ -109,7 +109,7 @@
 
   // ===== الخزانة =====
   const VIEW_KEY = "bc-view";
-  let view = store.get(VIEW_KEY) === "faces" ? "faces" : "spines";
+  let view = store.get(VIEW_KEY) === "spines" ? "spines" : "faces";
   const rows = [];
   const caseEl = $("case");
   function buildRows() {

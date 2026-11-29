@@ -216,3 +216,14 @@ body.bc-home{ background:var(--t-bg); }
   .bc-back .books{ margin-top:auto; }
 }
 .res2{ display:block; } .res2 button{ margin-inline-start:8px; }
+/* إصلاح: الأعمدة لا تتمدد بمحتوى الرف (الأغلفة) */
+.bookcase{ min-width:0; }
+.bc-row, .bc-back, .books{ min-width:0; max-width:100%; }
+@media (min-width:1000px){ .bookcase{ grid-template-columns:minmax(0,1fr) minmax(0,1fr); } }
+@media (max-width:400px){
+  .bc-facts{ gap:6px; } .bc-facts li{ padding:6px 10px; font-size:12.5px; } .bc-facts b{ font-size:15px; }
+  .plaque{ gap:8px; padding:7px 10px; } .plaque h3{ font-size:16.5px; } .plaque .pl-c{ font-size:11.5px; }
+  .bc-search .s-go{ padding:10px 16px; }
+  .arch{ padding-inline:14px; }
+}
+@media (max-width:719px){ .bs-main{ margin-top:30px; } }

@@ -30,7 +30,7 @@
 <script>try{var _t=localStorage.getItem("lib-theme:"+location.pathname.replace(/[^/]*$/,""));if(_t){var _s=document.getElementById("lib-theme")||document.createElement("style");_s.id="lib-theme";_s.textContent=_t;if(!_s.parentNode)document.head.appendChild(_s)}}catch(e){}</script>
 <link rel="stylesheet" href="assets/style.css?v=54">
 <link rel="stylesheet" href="assets/home.css?v=55">
-<link rel="stylesheet" href="assets/shelf.css?v=1">
+<link rel="stylesheet" href="assets/shelf.css?v=3">
 <!-- PWA:START (يُولَّد تلقائياً: python3 tools/pwa.py) -->
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -71,7 +71,7 @@
       <form class="bc-search" id="sForm" role="search">
         <svg class="s-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         <label class="sr" for="q">ابحث في المكتبة</label>
-        <input id="q" type="search" placeholder="ابحث باسم الكتاب أو الموضوع…" autocomplete="off" enterkeyhint="search">
+        <input id="q" type="search" placeholder="ابحث عن كتاب أو موضوع…" autocomplete="off" enterkeyhint="search">
         <button type="button" class="s-clear" id="qClear" aria-label="مسح البحث">✕</button>
         <button type="submit" class="s-go">بحث</button>
       </form>
@@ -134,8 +134,8 @@
     <div class="bc-head rv2">
       <div><div class="bc-kicker">رفوف المكتبة</div><h2 id="libH">خزانة الكتب</h2><p>كل رفّ مجموعة علمية، والكتب مرتبة كما أعدّها المؤلف.</p></div>
       <div class="vtoggle" id="vtoggle" role="group" aria-label="طريقة العرض">
-        <button type="button" data-v="spines" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3v16H5zM10 6h3v14h-3zM15.5 5.2l2.9-.8 3.6 14.8-2.9.8z"/></svg>الكعوب</button>
-        <button type="button" data-v="faces" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="7" height="10" rx="1"/><rect x="13" y="3" width="7" height="10" rx="1"/><path d="M3 18h18"/></svg>الأغلفة</button>
+        <button type="button" data-v="faces" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="7" height="10" rx="1"/><rect x="13" y="3" width="7" height="10" rx="1"/><path d="M3 18h18"/></svg>الأغلفة</button>
+        <button type="button" data-v="spines" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3v16H5zM10 6h3v14h-3zM15.5 5.2l2.9-.8 3.6 14.8-2.9.8z"/></svg>الكعوب</button>
       </div>
     </div>
     <nav class="gnav2" id="gnav" aria-label="رفوف المجموعات"><div class="gn-in" id="gnIn"></div></nav>
@@ -209,6 +209,6 @@
 </div>
 <div class="toast2" id="toast2" role="status" aria-live="polite"></div>
 <script src="assets/common.js?v=52"></script>
-<script src="assets/shelf.js?v=1"></script>
+<script src="assets/shelf.js?v=2"></script>
 </body>
 </html>
