@@ -1,12 +1,12 @@
 {
  "site": {
   "title": "المكتبة العلمية",
-  "author": "مؤلفات د. حمزة الفتحي",
+  "author": "مؤلفات د. حمزة بن فايع الفتحي",
   "subtitle": "مشروعات في بناء طالب العلم، وتنمية الوعي، وإحياء الشغف المعرفي",
   "brandTitle": "المكتبة العلمية",
-  "brandSub": "د. حمزة الفتحي",
-  "libraryName": "المكتبة العلمية — د. حمزة الفتحي",
-  "authorName": "د. حمزة الفتحي",
+  "brandSub": "د. حمزة بن فايع الفتحي",
+  "libraryName": "المكتبة العلمية — د. حمزة بن فايع الفتحي",
+  "authorName": "د. حمزة بن فايع الفتحي",
   "allowDownload": false,
   "allowPageShare": true,
   "counter": "",
@@ -67,5 +67,176 @@
   "appName": "المكتبة الرقمية - د. حمزة الفتحي",
   "appShortName": "مكتبة الفتحي"
  },
- "books": []
+ "books": [
+  {
+   "id": "b02",
+   "title": "مشروع الطالب الحضاري",
+   "file": "books/book-02.pdf",
+   "cover": "covers/book-02.jpg",
+   "pages": 57,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "بناء طالب العلم وتكوين شخصيته"
+  },
+  {
+   "id": "b03",
+   "title": "خمسون ومضة تربوية من السنة النبوية",
+   "file": "books/book-03.pdf",
+   "cover": "covers/book-03.jpg",
+   "pages": 61,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "بناء طالب العلم وتكوين شخصيته"
+  },
+  {
+   "id": "b04",
+   "title": "مقامات العلم في الذهنية الشرعية",
+   "file": "books/book-04.pdf",
+   "cover": "covers/book-04.jpg",
+   "pages": 121,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "بناء طالب العلم وتكوين شخصيته"
+  },
+  {
+   "id": "b05",
+   "title": "يا حبذا العلم",
+   "file": "books/book-05.pdf",
+   "cover": "covers/book-05.jpg",
+   "pages": 61,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "بناء طالب العلم وتكوين شخصيته"
+  },
+  {
+   "id": "b07",
+   "title": "عشرون خطأ للمبتدئين في الطلب",
+   "file": "books/book-07.pdf",
+   "cover": "covers/book-07.jpg",
+   "pages": 41,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "آداب الطلب وعوائقه وأخطائه"
+  },
+  {
+   "id": "b08",
+   "title": "عوائق الطلب العلمي وموانع النبوغ القيمي",
+   "file": "books/book-08.pdf",
+   "cover": "covers/book-08.jpg",
+   "pages": 53,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "آداب الطلب وعوائقه وأخطائه"
+  },
+  {
+   "id": "b09",
+   "title": "العلم الرباني والمورد الروحاني",
+   "file": "books/book-09.pdf",
+   "cover": "covers/book-09.jpg",
+   "pages": 120,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "آداب الطلب وعوائقه وأخطائه"
+  },
+  {
+   "id": "b10",
+   "title": "مكونات الشغف القرائي",
+   "file": "books/book-10.pdf",
+   "cover": "covers/book-10.jpg",
+   "pages": 47,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "القراءة والكتاب والتحصيل"
+  },
+  {
+   "id": "b15",
+   "title": "ترياق الهمم القرآنية",
+   "file": "books/book-15.pdf",
+   "cover": "covers/book-15.jpg",
+   "pages": 103,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "الهمم والتحفيز والإلهام"
+  },
+  {
+   "id": "b17",
+   "title": "سير مختصرة لعبر مزدهرة",
+   "file": "books/book-17.pdf",
+   "cover": "covers/book-17.jpg",
+   "pages": 236,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "الهمم والتحفيز والإلهام"
+  },
+  {
+   "id": "b18",
+   "title": "نثار علمية",
+   "file": "books/book-18.pdf",
+   "cover": "covers/book-18.jpg",
+   "pages": 172,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "الهمم والتحفيز والإلهام"
+  },
+  {
+   "id": "b19",
+   "title": "خفق البنود من شعر الهمم والصعود",
+   "file": "books/book-19.pdf",
+   "cover": "covers/book-19.jpg",
+   "pages": 89,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "الهمم والتحفيز والإلهام"
+  },
+  {
+   "id": "b20",
+   "title": "المجاهدة العلمية",
+   "file": "books/book-20.pdf",
+   "cover": "covers/book-20.jpg",
+   "pages": 56,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "الهمم والتحفيز والإلهام"
+  },
+  {
+   "id": "b21",
+   "title": "درر علمية من كلمات شيخ الإسلام ابن تيمية",
+   "file": "books/book-21.pdf",
+   "cover": "covers/book-21.jpg",
+   "pages": 112,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "الدرر والانتقاءات العلمية"
+  },
+  {
+   "id": "b22",
+   "title": "مواقف علمية للأئمة الأسلاف — الجزء 1",
+   "file": "books/book-22.pdf",
+   "cover": "covers/book-22.jpg",
+   "pages": 232,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "الدرر والانتقاءات العلمية"
+  },
+  {
+   "id": "b24",
+   "title": "روانق العلم عند الحكماء",
+   "file": "books/book-24.pdf",
+   "cover": "covers/book-24.jpg",
+   "pages": 161,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "الدرر والانتقاءات العلمية"
+  },
+  {
+   "id": "b25",
+   "title": "قناطير مقنطرة من العلم والحكم المبهرة",
+   "file": "books/book-25.pdf",
+   "cover": "covers/book-25.jpg",
+   "pages": 123,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "الدرر والانتقاءات العلمية"
+  }
+ ]
 }
