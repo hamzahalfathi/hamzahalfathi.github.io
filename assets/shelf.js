@@ -123,13 +123,22 @@
       back.appendChild(pl);
       if (g.desc) back.appendChild(el("p", "bc-desc", g.desc));
       const shelf = el("div", "books" + (view === "faces" ? " faces" : "")); shelf.setAttribute("role", "list");
-      const items = list.map((b, i) => { const it = view === "faces" ? makeFace(b, i) : makeSpine(b, i); it.setAttribute("role", "listitem"); it._q = norm([b.title, g.name, ...catsOf(b)].join(" ")); it.onclick = () => openSheet(b, list, it); shelf.appendChild(it); return it; });
+      const items = list.map((b, i) => { const it = view === "faces" ? makeFace(b, i) : makeSpine(b, i); const slot = el("div", "slot"); slot.setAttribute("role", "listitem"); slot.appendChild(it); it._slot = slot; it._q = norm([b.title, g.name, ...catsOf(b)].join(" ")); it.onclick = () => openSheet(b, list, it); shelf.appendChild(slot); return it; });
+      let tile = null, more = null;
       if (!list.length) shelf.appendChild(el("div", "bc-empty-row", "لا توجد كتب على هذا الرف حالياً"));
-      else shelf.appendChild(el("span", "bookend"));
+      else {
+        // بطاقة «عرض الكل» في آخر الرف + زر أسفله: يظهران فقط إذا زادت الكتب عن عرض الرف
+        tile = el("button", "more-tile"); tile.type = "button"; tile.hidden = true; tile.innerHTML = svg('<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>');
+        tile.append(el("b", "", en(list.length)), el("span", "", "عرض كل كتب الرف")); shelf.appendChild(tile);
+        shelf.appendChild(el("span", "bookend"));
+      }
       back.appendChild(shelf);
       back.appendChild(el("span", "row-fade l")); back.appendChild(el("span", "row-fade r"));
+      if (list.length) { more = el("button", "row-more"); more.type = "button"; more.hidden = true; more.setAttribute("aria-expanded", "false"); more.setAttribute("aria-controls", "shelf-" + (gi + 1)); back.appendChild(more);
+        const toggle = () => setOpen(row, !row.classList.contains("open")); more.onclick = toggle; tile.onclick = toggle; }
       row.appendChild(back); row.appendChild(el("div", "plank"));
-      row._items = items; row._count = pc; row._list = list; row._shelf = shelf;
+      row._items = items; row._count = pc; row._list = list; row._shelf = shelf; row._more = more; row._tile = tile;
+      if (openRows.has(g.name)) row.classList.add("open");
       caseEl.insertBefore(row, $("bcNone"));
       rows.push(row);
       shelf.addEventListener("scroll", () => edge(row), { passive: true });
@@ -138,7 +147,18 @@
     if (topList) addTopRow();
     filter();
   }
-  function edge(row) { const s = row._shelf, max = s.scrollWidth - s.clientWidth; const x = Math.abs(s.scrollLeft); row.classList.toggle("ovr", max > 4 && x > 4); row.classList.toggle("ovl", max > 4 && x < max - 4); }
+  function edge(row) { const s = row._shelf, max = s.scrollWidth - s.clientWidth; const x = Math.abs(s.scrollLeft); row.classList.toggle("ovr", max > 4 && x > 4); row.classList.toggle("ovl", max > 4 && x < max - 4);
+    if (!row._more) return; const open = row.classList.contains("open"); const over = max > 4 || open;
+    row._tile.hidden = open || !(max > 4) ; row._more.hidden = !over || !!curQ;
+    row._more.setAttribute("aria-expanded", String(open));
+    row._more.innerHTML = svg('<path d="m6 9 6 6 6-6"/>', 2.2); row._more.append(open ? "طيّ الرف" : "عرض كل كتب الرف (" + en(row._list.length) + ")"); }
+  const openRows = new Set();
+  function setOpen(row, on) {
+    row.classList.toggle("open", on); if (on) openRows.add(row._g.name); else openRows.delete(row._g.name);
+    row._shelf.scrollLeft = 0; edge(row);
+    if (!on) { const top = row.getBoundingClientRect().top; if (top < tbH() + 60) goTo(row); }
+    else if (row._tile && document.activeElement === row._tile) row._items[0] && row._items[0].focus({ preventScroll: true });
+  }
   addEventListener("resize", () => rows.forEach(edge), { passive: true });
   const rowIO = "IntersectionObserver" in window ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); rowIO.unobserve(e.target); } }), { rootMargin: "0px 0px -10% 0px" }) : null;
 
@@ -170,7 +190,7 @@
   let curQ = "";
   function filter() {
     const raw = $("q").value.trim(); curQ = norm(raw); let total = 0;
-    rows.forEach((r) => { if (r._top) { r.hidden = !!curQ; return; } let n = 0; r._items.forEach((it) => { const on = !curQ || it._q.includes(curQ); it.hidden = !on; if (on) n++; }); total += n; r.hidden = !!curQ && !n; r._count.textContent = curQ ? en(n) + " من " + en(r._list.length) : en(r._list.length) + " " + plural(r._list.length, "book"); edge(r); });
+    rows.forEach((r) => { if (r._top) { r.hidden = !!curQ; return; } let n = 0; r._items.forEach((it) => { const on = !curQ || it._q.includes(curQ); it._slot.hidden = !on; if (on) n++; }); total += n; r.hidden = !!curQ && !n; r._count.textContent = curQ ? en(n) + " من " + en(r._list.length) : en(r._list.length) + " " + plural(r._list.length, "book"); edge(r); });
     $("bcNone").hidden = !curQ || total > 0;
     $("res2").hidden = !curQ; $("resN").textContent = ar(total); $("resQ").textContent = raw;
     $("sForm").classList.toggle("has", !!raw);
@@ -337,7 +357,7 @@
   buildRows();
   const io = "IntersectionObserver" in window ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" }) : null;
   document.querySelectorAll(".rv2").forEach((x) => (io ? io.observe(x) : x.classList.add("in")));
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => document.querySelectorAll(".spine").forEach(fitTitle));
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { document.querySelectorAll(".spine").forEach(fitTitle); rows.forEach(edge); });
   // فتح كتاب مباشرة: ‎#b/المعرّف
   const m = decodeURIComponent(location.hash).match(/^#b\/(.+)$/); if (m) { const b = books.find((x) => x.id === m[1]); if (b) openSheet(b, inGrp(grpOf(b) || GROUPS[0]), null); }
 })();

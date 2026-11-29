@@ -227,3 +227,37 @@ body.bc-home{ background:var(--t-bg); }
   .arch{ padding-inline:14px; }
 }
 @media (max-width:719px){ .bs-main{ margin-top:30px; } }
+
+/* ---------- اسم المكتبة في الشريط العلوي والتذييل: محاذاة متقاربة ---------- */
+.bc-home .brand{ gap:10px; align-items:center; }
+.bc-home .brand-txt{ gap:0; justify-content:center; }
+.bc-home .brand-txt b{ font-family:"Amiri",serif; font-weight:700; font-size:19px; line-height:1.15; color:var(--t-primary); padding:0; }
+.bc-home .brand-txt small{ font-family:"Plex",sans-serif; font-weight:600; font-size:12.5px; line-height:1.35; color:var(--t-accent-text, #8a6d33); padding:0; margin-top:1px; }
+.bc-home .foot .brand-txt{ gap:2px; }
+.bc-home .foot .brand-txt b{ font-size:24px; color:#fff; }
+.bc-home .foot .brand-txt small{ font-size:14px; color:var(--t-accent); }
+@media (max-width:640px){ .bc-home .brand-txt b{ font-size:17.5px; } .bc-home .brand-txt small{ font-size:11.5px; } }
+
+/* ---------- رفوف تتسع لأي عدد من الكتب ---------- */
+.slot{ flex:none; height:var(--spine-h); display:flex; align-items:flex-end; }
+.slot[hidden]{ display:none; }
+.more-tile{ flex:none; align-self:flex-end; height:calc(var(--spine-h) * .98); width:104px; border-radius:6px; border:1.5px dashed rgb(var(--t-accent-rgb)/.6); background:rgb(var(--t-accent-rgb)/.08); color:var(--t-accent); font:inherit; cursor:pointer; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; padding:8px; text-align:center; }
+.more-tile b{ font-size:26px; line-height:1; font-weight:700; }
+.more-tile span{ font-size:13px; font-weight:600; line-height:1.5; }
+.more-tile svg{ width:20px; height:20px; }
+.more-tile[hidden]{ display:none; }
+.row-more{ display:flex; align-items:center; justify-content:center; gap:8px; width:100%; margin:0; padding:11px 12px 12px; border:0; background:rgb(var(--t-primary-dd-rgb)/.6); color:var(--t-accent); font:inherit; font-size:14px; font-weight:600; cursor:pointer; border-radius:0 0 8px 8px; }
+.row-more svg{ width:17px; height:17px; transition:transform .3s var(--ease); }
+.row-more[hidden]{ display:none; }
+.bc-row.open .row-more svg{ transform:rotate(180deg); }
+/* الرف المفتوح: الكتب تلتف في عدة طوابق، وبين كل طابق لوح خشبي */
+.bc-row.open .books{ flex-wrap:wrap; overflow:visible; row-gap:38px; justify-content:center;
+  background:repeating-linear-gradient(180deg, transparent 0, transparent calc(22px + var(--spine-h)), rgb(var(--t-accent-rgb)/.85) calc(22px + var(--spine-h)), rgb(var(--t-accent-rgb)/.85) calc(23.5px + var(--spine-h)), var(--t-primary-l) calc(23.5px + var(--spine-h)), var(--t-primary-d) calc(31px + var(--spine-h)), var(--wood) calc(38px + var(--spine-h)), transparent calc(38px + var(--spine-h)), transparent calc(38px + var(--spine-h) + 1px));
+  background-size:100% calc(38px + var(--spine-h)); margin:0 -6px; padding-inline:22px; }
+.bc-row.open .books .bookend, .bc-row.open .more-tile, .bc-row.open .row-fade{ display:none; }
+@media (min-width:1000px){ .bc-row.open{ grid-column:1/-1; } }
+@media (max-width:640px){
+  .bc-row.open{ --spine-h:124px; }
+  .bc-row.open .books{ padding-inline:8px; column-gap:10px; }
+  .bc-row.open .books.faces{ gap:38px 10px; }
+}
