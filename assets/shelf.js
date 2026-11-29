@@ -133,6 +133,7 @@
         shelf.appendChild(el("span", "bookend"));
       }
       back.appendChild(shelf);
+      if (list.length) { const hint = el("div", "swipe-hint"); hint.innerHTML = svg('<path d="m15 6-6 6 6 6"/>', 2.2); hint.append("اسحب لرؤية بقية الكتب"); back.appendChild(hint); }
       back.appendChild(el("span", "row-fade l")); back.appendChild(el("span", "row-fade r"));
       if (list.length) { more = el("button", "row-more"); more.type = "button"; more.hidden = true; more.setAttribute("aria-expanded", "false"); more.setAttribute("aria-controls", "shelf-" + (gi + 1)); back.appendChild(more);
         const toggle = () => setOpen(row, !row.classList.contains("open")); more.onclick = toggle; tile.onclick = toggle; }
@@ -151,7 +152,13 @@
     if (!row._more) return; const open = row.classList.contains("open"); const over = max > 4 || open;
     row._tile.hidden = open || !(max > 4) ; row._more.hidden = !over || !!curQ;
     row._more.setAttribute("aria-expanded", String(open));
-    row._more.innerHTML = svg('<path d="m6 9 6 6 6-6"/>', 2.2); row._more.append(open ? "طيّ الرف" : "عرض كل كتب الرف (" + en(row._list.length) + ")"); }
+    if (open) { row._more.innerHTML = svg('<path d="m6 15 6-6 6 6"/>', 2.2); row._more.append("طيّ الرف"); }
+    else { row._more.innerHTML = svg('<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>', 2); row._more.append("عرض كل الكتب"); row._more.appendChild(el("span", "rm-n", en(row._list.length))); }
+    row._more.setAttribute("aria-label", open ? "طيّ رف " + row._g.name : "عرض كل كتب رف " + row._g.name + " — " + row._list.length);
+    if (!open && max > 4 && !row._nudged && !RM && row.classList.contains("in") && !nudgedOnce) { row._nudged = true; nudgedOnce = true; nudge(row); } }
+  let nudgedOnce = false;
+  function nudge(row) { // حركة سحب خفيفة مرة واحدة: توضّح أن الرف فيه كتب أخرى
+    const s = row._shelf; setTimeout(() => { s.scrollTo({ left: s.scrollLeft - 70, behavior: "smooth" }); setTimeout(() => s.scrollTo({ left: 0, behavior: "smooth" }), 650); }, 700); }
   const openRows = new Set();
   function setOpen(row, on) {
     row.classList.toggle("open", on); if (on) openRows.add(row._g.name); else openRows.delete(row._g.name);
@@ -160,7 +167,7 @@
     else if (row._tile && document.activeElement === row._tile) row._items[0] && row._items[0].focus({ preventScroll: true });
   }
   addEventListener("resize", () => rows.forEach(edge), { passive: true });
-  const rowIO = "IntersectionObserver" in window ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); rowIO.unobserve(e.target); } }), { rootMargin: "0px 0px -10% 0px" }) : null;
+  const rowIO = "IntersectionObserver" in window ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); rowIO.unobserve(e.target); if (e.target._shelf) setTimeout(() => edge(e.target), 50); } }), { rootMargin: "0px 0px -10% 0px" }) : null;
 
   // شريط المجموعات
   const gn = $("gnIn");
