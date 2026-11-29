@@ -297,3 +297,7 @@ body.bc-home{ background:var(--t-bg); }
   background:linear-gradient(180deg, #f6e7bf 0%, var(--t-accent) 55%, #b8955a 100%); -webkit-background-clip:text; background-clip:text; color:transparent;
   filter:drop-shadow(0 2px 6px rgb(0 0 0/.35)); }
 .bc-home .stats-wrap{ margin-top:22px; } .bc-home .stats-wrap:has(.stats[hidden]){ margin-top:0; }
+/* اسم المؤلف في الشريط العلوي والتذييل بنفس خط المسيري المعتمد */
+.bc-home .brand-txt small{ font-family:"El Messiri","Plex",sans-serif; font-weight:700; font-size:13.5px; line-height:1.55; }
+.bc-home .foot .brand-txt small{ font-size:16px; line-height:1.6; }
+@media (max-width:640px){ .bc-home .brand-txt small{ font-size:12.5px; } }
