@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mohdalshehri.github.io/alfathi/sitemap.xml
+Sitemap: https://hamzahalfathi.github.io/sitemap.xml

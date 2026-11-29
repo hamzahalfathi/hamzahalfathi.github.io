@@ -3,43 +3,43 @@
 > مشروعات في بناء طالب العلم، وتنمية الوعي، وإحياء الشغف المعرفي — د. حمزة بن فايع الفتحي، فيها ٢٤ كتاباً باللغة العربية.
 > تُقرأ الكتب مجاناً على الموقع بتقليب الصفحات؛ ولكل كتاب صفحة فيها بياناته ورابط قراءته.
 
-- الموقع: https://mohdalshehri.github.io/alfathi/
+- الموقع: https://hamzahalfathi.github.io/
 
 ## بناء طالب العلم وتكوين شخصيته
 
-- [سلالم العلم ومدارج الفهم](https://mohdalshehri.github.io/alfathi/kitab/b01.html): بناء طالب العلم وتكوين شخصيته، ٢١٢ صفحة
-- [مشروع الطالب الحضاري](https://mohdalshehri.github.io/alfathi/kitab/b02.html): بناء طالب العلم وتكوين شخصيته، ٥٧ صفحة
-- [خمسون ومضة تربوية من السنة النبوية](https://mohdalshehri.github.io/alfathi/kitab/b03.html): بناء طالب العلم وتكوين شخصيته، ٦١ صفحة
-- [مقامات العلم في الذهنية الشرعية](https://mohdalshehri.github.io/alfathi/kitab/b04.html): بناء طالب العلم وتكوين شخصيته، ١٢١ صفحة
-- [يا حبذا العلم](https://mohdalshehri.github.io/alfathi/kitab/b05.html): بناء طالب العلم وتكوين شخصيته، ٦١ صفحة
-- [أريد العلم ولكن](https://mohdalshehri.github.io/alfathi/kitab/b06.html): بناء طالب العلم وتكوين شخصيته، ٥٠ صفحة
+- [سلالم العلم ومدارج الفهم](https://hamzahalfathi.github.io/kitab/b01.html): بناء طالب العلم وتكوين شخصيته، ٢١٢ صفحة
+- [مشروع الطالب الحضاري](https://hamzahalfathi.github.io/kitab/b02.html): بناء طالب العلم وتكوين شخصيته، ٥٧ صفحة
+- [خمسون ومضة تربوية من السنة النبوية](https://hamzahalfathi.github.io/kitab/b03.html): بناء طالب العلم وتكوين شخصيته، ٦١ صفحة
+- [مقامات العلم في الذهنية الشرعية](https://hamzahalfathi.github.io/kitab/b04.html): بناء طالب العلم وتكوين شخصيته، ١٢١ صفحة
+- [يا حبذا العلم](https://hamzahalfathi.github.io/kitab/b05.html): بناء طالب العلم وتكوين شخصيته، ٦١ صفحة
+- [أريد العلم ولكن](https://hamzahalfathi.github.io/kitab/b06.html): بناء طالب العلم وتكوين شخصيته، ٥٠ صفحة
 
 ## آداب الطلب وعوائقه وأخطائه
 
-- [عشرون خطأ للمبتدئين في الطلب](https://mohdalshehri.github.io/alfathi/kitab/b07.html): آداب الطلب وعوائقه وأخطائه، ٤١ صفحة
-- [عوائق الطلب العلمي وموانع النبوغ القيمي](https://mohdalshehri.github.io/alfathi/kitab/b08.html): آداب الطلب وعوائقه وأخطائه، ٥٣ صفحة
-- [العلم الرباني والمورد الروحاني](https://mohdalshehri.github.io/alfathi/kitab/b09.html): آداب الطلب وعوائقه وأخطائه، ١٢٠ صفحة
+- [عشرون خطأ للمبتدئين في الطلب](https://hamzahalfathi.github.io/kitab/b07.html): آداب الطلب وعوائقه وأخطائه، ٤١ صفحة
+- [عوائق الطلب العلمي وموانع النبوغ القيمي](https://hamzahalfathi.github.io/kitab/b08.html): آداب الطلب وعوائقه وأخطائه، ٥٣ صفحة
+- [العلم الرباني والمورد الروحاني](https://hamzahalfathi.github.io/kitab/b09.html): آداب الطلب وعوائقه وأخطائه، ١٢٠ صفحة
 
 ## القراءة والكتاب والتحصيل
 
-- [مكونات الشغف القرائي](https://mohdalshehri.github.io/alfathi/kitab/b10.html): القراءة والكتاب والتحصيل، ٤٧ صفحة
-- [أربعون الحفظ والتحصيل من كلم السيد النبيل محمد ﷺ](https://mohdalshehri.github.io/alfathi/kitab/b11.html): القراءة والكتاب والتحصيل، ٥٤ صفحة
-- [سمات الكتب ومحتوياتها (المجموعة الأولى)](https://mohdalshehri.github.io/alfathi/kitab/b12.html): القراءة والكتاب والتحصيل، ٩٣ صفحة
-- [الخطوات الميسورة إلى الكتب الستة المشهورة](https://mohdalshehri.github.io/alfathi/kitab/b13.html): القراءة والكتاب والتحصيل، ١١٩ صفحة
-- [إشراقات التربية المكتبية (همسات الدار)](https://mohdalshehri.github.io/alfathi/kitab/b14.html): القراءة والكتاب والتحصيل، ٦٦ صفحة
-- [المكتبة القرآنية](https://mohdalshehri.github.io/alfathi/kitab/b26.html): القراءة والكتاب والتحصيل، ٩ صفحات
+- [مكونات الشغف القرائي](https://hamzahalfathi.github.io/kitab/b10.html): القراءة والكتاب والتحصيل، ٤٧ صفحة
+- [أربعون الحفظ والتحصيل من كلم السيد النبيل محمد ﷺ](https://hamzahalfathi.github.io/kitab/b11.html): القراءة والكتاب والتحصيل، ٥٤ صفحة
+- [سمات الكتب ومحتوياتها (المجموعة الأولى)](https://hamzahalfathi.github.io/kitab/b12.html): القراءة والكتاب والتحصيل، ٩٣ صفحة
+- [الخطوات الميسورة إلى الكتب الستة المشهورة](https://hamzahalfathi.github.io/kitab/b13.html): القراءة والكتاب والتحصيل، ١١٩ صفحة
+- [إشراقات التربية المكتبية (همسات الدار)](https://hamzahalfathi.github.io/kitab/b14.html): القراءة والكتاب والتحصيل، ٦٦ صفحة
+- [المكتبة القرآنية](https://hamzahalfathi.github.io/kitab/b26.html): القراءة والكتاب والتحصيل، ٩ صفحات
 
 ## الهمم والتحفيز والإلهام
 
-- [ترياق الهمم القرآنية](https://mohdalshehri.github.io/alfathi/kitab/b15.html): الهمم والتحفيز والإلهام، ١٠٣ صفحات
-- [سير مختصرة لعبر مزدهرة](https://mohdalshehri.github.io/alfathi/kitab/b17.html): الهمم والتحفيز والإلهام، ٢٣٦ صفحة
-- [نثار علمية](https://mohdalshehri.github.io/alfathi/kitab/b18.html): الهمم والتحفيز والإلهام، ١٧٢ صفحة
-- [خفق البنود من شعر الهمم والصعود](https://mohdalshehri.github.io/alfathi/kitab/b19.html): الهمم والتحفيز والإلهام، ٨٩ صفحة
-- [المجاهدة العلمية](https://mohdalshehri.github.io/alfathi/kitab/b20.html): الهمم والتحفيز والإلهام، ٥٦ صفحة
+- [ترياق الهمم القرآنية](https://hamzahalfathi.github.io/kitab/b15.html): الهمم والتحفيز والإلهام، ١٠٣ صفحات
+- [سير مختصرة لعبر مزدهرة](https://hamzahalfathi.github.io/kitab/b17.html): الهمم والتحفيز والإلهام، ٢٣٦ صفحة
+- [نثار علمية](https://hamzahalfathi.github.io/kitab/b18.html): الهمم والتحفيز والإلهام، ١٧٢ صفحة
+- [خفق البنود من شعر الهمم والصعود](https://hamzahalfathi.github.io/kitab/b19.html): الهمم والتحفيز والإلهام، ٨٩ صفحة
+- [المجاهدة العلمية](https://hamzahalfathi.github.io/kitab/b20.html): الهمم والتحفيز والإلهام، ٥٦ صفحة
 
 ## الدرر والانتقاءات العلمية
 
-- [درر علمية من كلمات شيخ الإسلام ابن تيمية](https://mohdalshehri.github.io/alfathi/kitab/b21.html): الدرر والانتقاءات العلمية، ١١٢ صفحة
-- [مواقف علمية للأئمة الأسلاف — الجزء 1](https://mohdalshehri.github.io/alfathi/kitab/b22.html): الدرر والانتقاءات العلمية، ٢٣٢ صفحة
-- [روانق العلم عند الحكماء](https://mohdalshehri.github.io/alfathi/kitab/b24.html): الدرر والانتقاءات العلمية، ١٦١ صفحة
-- [قناطير مقنطرة من العلم والحكم المبهرة](https://mohdalshehri.github.io/alfathi/kitab/b25.html): الدرر والانتقاءات العلمية، ١٢٣ صفحة
+- [درر علمية من كلمات شيخ الإسلام ابن تيمية](https://hamzahalfathi.github.io/kitab/b21.html): الدرر والانتقاءات العلمية، ١١٢ صفحة
+- [مواقف علمية للأئمة الأسلاف — الجزء 1](https://hamzahalfathi.github.io/kitab/b22.html): الدرر والانتقاءات العلمية، ٢٣٢ صفحة
+- [روانق العلم عند الحكماء](https://hamzahalfathi.github.io/kitab/b24.html): الدرر والانتقاءات العلمية، ١٦١ صفحة
+- [قناطير مقنطرة من العلم والحكم المبهرة](https://hamzahalfathi.github.io/kitab/b25.html): الدرر والانتقاءات العلمية، ١٢٣ صفحة
