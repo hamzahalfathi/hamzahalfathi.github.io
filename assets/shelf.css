@@ -290,3 +290,9 @@ body.bc-home{ background:var(--t-bg); }
 .back-all svg{ width:17px; height:17px; }
 .back-all[hidden]{ display:none; }
 .desk, #soon{ scroll-margin-top:calc(var(--tb-h,60px) + 12px); }
+
+/* اسم المؤلف بخط المسيري مع التشكيل */
+@font-face{ font-family:"El Messiri"; src:url("../fonts/el-messiri-arabic-700-normal.woff2") format("woff2"); font-weight:700; font-display:swap; }
+.wall .au.art{ font-family:"El Messiri","Amiri",serif; font-weight:700; font-size:clamp(25px,5.6vw,36px); line-height:1.9; margin-top:6px;
+  background:linear-gradient(180deg, #f6e7bf 0%, var(--t-accent) 55%, #b8955a 100%); -webkit-background-clip:text; background-clip:text; color:transparent;
+  filter:drop-shadow(0 2px 6px rgb(0 0 0/.35)); }

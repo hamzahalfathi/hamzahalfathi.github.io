@@ -19,6 +19,8 @@
   // ===== النصوص =====
   if (site.title) { $("title").textContent = site.title; document.title = plain(site.title) + (site.author ? " — " + site.author : ""); }
   $("author").textContent = site.author || ""; $("author").hidden = !site.author;
+  if (site.authorArt && site.authorArt.name) { const au = $("author"); au.textContent = ""; au.classList.add("art"); au.setAttribute("aria-label", site.author || plain(site.authorArt.name));
+    if (site.authorArt.pre) au.appendChild(el("span", "au-pre", site.authorArt.pre)); au.appendChild(el("span", "au-name", site.authorArt.name)); au.hidden = false; }
   $("subtitle").textContent = site.subtitle || ""; $("subtitle").hidden = !site.subtitle;
   $("bTitle").textContent = $("fTitle").textContent = site.brandTitle || site.title || "المكتبة";
   $("bAuthor").textContent = $("fAuthor").textContent = site.brandSub || site.author || "";
