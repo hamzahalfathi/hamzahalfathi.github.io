@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-29T21:55Z",
- "total": 56,
- "last28": 56,
+ "updated": "2026-11-29T23:54Z",
+ "total": 57,
+ "last28": 57,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 47
+   "count": 48
   },
   {
    "code": "DZ",
@@ -447,7 +447,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 52
+   "count": 53
   },
   {
    "id": "desktop",
