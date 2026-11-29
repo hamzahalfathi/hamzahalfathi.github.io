@@ -69,6 +69,17 @@
  },
  "books": [
   {
+   "id": "b01",
+   "title": "سلالم العلم ومدارج الفهم",
+   "file": "books/book-01.pdf",
+   "cover": "covers/book-01.jpg",
+   "pages": 212,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "بناء طالب العلم وتكوين شخصيته",
+   "spine": "#675737"
+  },
+  {
    "id": "b02",
    "title": "مشروع الطالب الحضاري",
    "file": "books/book-02.pdf",
