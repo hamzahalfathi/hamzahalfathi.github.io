@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-29T15:54Z",
- "total": 32,
- "last28": 32,
+ "updated": "2026-11-29T16:56Z",
+ "total": 35,
+ "last28": 35,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 27
+   "count": 29
   },
   {
    "code": "EG",
@@ -26,6 +26,11 @@
   {
    "code": "CA",
    "name": "Canada",
+   "count": 1
+  },
+  {
+   "code": "DZ",
+   "name": "Algeria",
    "count": 1
   }
  ],
@@ -388,7 +393,7 @@
   ],
   [
    "2026-11-29",
-   32
+   35
   ]
  ],
  "pages": [
@@ -421,14 +426,14 @@
   {
    "id": "",
    "name": "",
-   "count": 21
+   "count": 24
   }
  ],
  "sizes": [
   {
    "id": "phone",
    "name": "",
-   "count": 29
+   "count": 32
   },
   {
    "id": "desktop",
