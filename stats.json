@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-29T20:57Z",
- "total": 54,
- "last28": 54,
+ "updated": "2026-11-29T21:55Z",
+ "total": 56,
+ "last28": 56,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 45
+   "count": 47
   },
   {
    "code": "DZ",
@@ -420,16 +420,16 @@
    "count": 3
   },
   {
+   "path": "/book/b01",
+   "count": 2
+  },
+  {
    "path": "/book/b02",
    "count": 2
   },
   {
    "path": "/book/b10",
    "count": 2
-  },
-  {
-   "path": "/book/b01",
-   "count": 1
   },
   {
    "path": "/book/b12",
@@ -440,14 +440,14 @@
   {
    "id": "",
    "name": "",
-   "count": 32
+   "count": 33
   }
  ],
  "sizes": [
   {
    "id": "phone",
    "name": "",
-   "count": 50
+   "count": 52
   },
   {
    "id": "desktop",
