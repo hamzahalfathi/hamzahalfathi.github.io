@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-29T16:56Z",
- "total": 35,
- "last28": 35,
+ "updated": "2026-11-29T17:54Z",
+ "total": 39,
+ "last28": 39,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 29
+   "count": 33
   },
   {
    "code": "EG",
@@ -393,7 +393,7 @@
   ],
   [
    "2026-11-29",
-   35
+   39
   ]
  ],
  "pages": [
@@ -426,14 +426,14 @@
   {
    "id": "",
    "name": "",
-   "count": 24
+   "count": 28
   }
  ],
  "sizes": [
   {
    "id": "phone",
    "name": "",
-   "count": 32
+   "count": 36
   },
   {
    "id": "desktop",
