@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-29T14:13Z",
- "total": 18,
- "last28": 18,
+ "updated": "2026-11-29T14:57Z",
+ "total": 22,
+ "last28": 22,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 15
+   "count": 19
   },
   {
    "code": "AM",
@@ -383,13 +383,17 @@
   ],
   [
    "2026-11-29",
-   18
+   22
   ]
  ],
  "pages": [
   {
    "path": "/book/b07",
    "count": 3
+  },
+  {
+   "path": "/book/b05",
+   "count": 1
   },
   {
    "path": "/book/b02",
@@ -412,14 +416,14 @@
   {
    "id": "",
    "name": "",
-   "count": 10
+   "count": 13
   }
  ],
  "sizes": [
   {
    "id": "phone",
    "name": "",
-   "count": 15
+   "count": 19
   },
   {
    "id": "desktop",
