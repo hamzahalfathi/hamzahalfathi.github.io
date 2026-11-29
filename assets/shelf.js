@@ -138,7 +138,7 @@
       if (list.length) { more = el("button", "row-more"); more.type = "button"; more.hidden = true; more.setAttribute("aria-expanded", "false"); more.setAttribute("aria-controls", "shelf-" + (gi + 1)); back.appendChild(more);
         const toggle = () => setOpen(row, !row.classList.contains("open")); more.onclick = toggle; tile.onclick = toggle; }
       row.appendChild(back); row.appendChild(el("div", "plank"));
-      row._items = items; row._count = pc; row._list = list; row._shelf = shelf; row._more = more; row._tile = tile;
+      row._gi = gi; row._items = items; row._count = pc; row._list = list; row._shelf = shelf; row._more = more; row._tile = tile;
       if (openRows.has(g.name)) row.classList.add("open");
       caseEl.insertBefore(row, $("bcNone"));
       rows.push(row);
@@ -149,7 +149,7 @@
     filter();
   }
   function edge(row) { const s = row._shelf, max = s.scrollWidth - s.clientWidth; const x = Math.abs(s.scrollLeft); row.classList.toggle("ovr", max > 4 && x > 4); row.classList.toggle("ovl", max > 4 && x < max - 4);
-    if (!row._more) return; const open = row.classList.contains("open"); const over = max > 4 || open;
+    if (!row._more) return; const open = row.classList.contains("open") || row.classList.contains("solo"); if (row.classList.contains("solo")) { row._tile.hidden = true; row._more.hidden = true; return; } const over = max > 4 || open;
     row._tile.hidden = open || !(max > 4) ; row._more.hidden = !over || !!curQ;
     row._more.setAttribute("aria-expanded", String(open));
     if (open) { row._more.innerHTML = svg('<path d="m6 15 6-6 6 6"/>', 2.2); row._more.append("طيّ الرف"); }
@@ -169,22 +169,32 @@
   addEventListener("resize", () => rows.forEach(edge), { passive: true });
   const rowIO = "IntersectionObserver" in window ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); rowIO.unobserve(e.target); if (e.target._shelf) setTimeout(() => edge(e.target), 50); } }), { rootMargin: "0px 0px -10% 0px" }) : null;
 
-  // شريط المجموعات
-  const gn = $("gnIn");
-  const chip = (label, n, target) => { const b = el("button"); b.type = "button"; b.append(document.createTextNode(label)); b.appendChild(el("small", "", en(n))); b.onclick = () => { setActive(b); goTo(target()); }; gn.appendChild(b); return b; };
-  const allChip = chip("كل الرفوف", books.length, () => caseEl);
-  const gChips = GROUPS.map((g, gi) => chip(g.name, inGrp(g).length, () => $("shelf-" + (gi + 1))));
-  function setActive(b) { gn.querySelectorAll("button").forEach((x) => x.classList.toggle("on", x === b)); if (b) gn.scrollTo({ left: b.offsetLeft - (gn.clientWidth - b.offsetWidth) / 2, behavior: RM ? "auto" : "smooth" }); }
+  // شريط المجموعات: الضغط على مجموعة يعرض رفّها وحده مفتوحاً بكل كتبه، و«كل الرفوف» يعيد الخزانة كاملة
+  const gn = $("gnIn"); let curG = null;
+  const chip = (label, n, gi) => { const b = el("button"); b.type = "button"; b.append(document.createTextNode(label)); b.appendChild(el("small", "", en(n))); b.setAttribute("aria-pressed", "false"); b.onclick = () => pickGroup(gi, true); gn.appendChild(b); return b; };
+  const allChip = chip("كل الرفوف", books.length, null);
+  const gChips = GROUPS.map((g, gi) => chip(g.name, inGrp(g).length, gi));
+  function setActive(b) { gn.querySelectorAll("button").forEach((x) => { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", String(x === b)); }); if (b) gn.scrollTo({ left: b.offsetLeft - (gn.clientWidth - b.offsetWidth) / 2, behavior: RM ? "auto" : "smooth" }); }
   const tbH = () => $("topbar").offsetHeight; document.documentElement.style.setProperty("--tb-h", tbH() + "px");
   function goTo(node) { if (!node) return; const y = node.getBoundingClientRect().top + scrollY - tbH() - $("gnav").offsetHeight - 8; scrollTo({ top: y, behavior: RM ? "auto" : "smooth" }); }
+  const hashOf = (gi) => (gi == null ? location.pathname + location.search : "#shelf-" + (gi + 1));
+  function pickGroup(gi, push) {
+    if (gi === curG && push) { if (gi != null) goTo($("library")); return; }
+    curG = gi; setActive(gi == null ? allChip : gChips[gi]);
+    if ($("q").value) { $("q").value = ""; }
+    if (push) { try { history.pushState({ shelf: gi == null ? 0 : gi + 1 }, "", hashOf(gi)); } catch (e) {} }
+    filter();
+    const head = $("libHead"); head.querySelector("h2").textContent = gi == null ? "خزانة الكتب" : GROUPS[gi].name;
+    head.querySelector("p").textContent = gi == null ? "كل رفّ مجموعة علمية، والكتب مرتبة كما أعدّها المؤلف." : (GROUPS[gi].desc || "");
+    $("backAll").hidden = gi == null;
+    if (push || gi != null) goTo($("library"));
+  }
+  const groupFromHash = () => { const m = location.hash.match(/^#shelf-(\d+)$/); const i = m ? +m[1] - 1 : -1; return i >= 0 && i < GROUPS.length ? i : null; };
+  addEventListener("popstate", () => { if (!sh.hidden) return; const gi = groupFromHash(); if (gi !== curG) pickGroup(gi, false); });
   setActive(allChip);
-  // تفعيل الرف الظاهر أثناء التمرير
   addEventListener("scroll", () => {
     $("topbar").classList.toggle("stuck", scrollY > 40);
     const gnav = $("gnav"); gnav.classList.toggle("stuck", gnav.getBoundingClientRect().top <= tbH() + 1);
-    if (curQ) return; const line = tbH() + gnav.offsetHeight + 60; let act = allChip;
-    rows.forEach((r, i) => { if (!r._top && r.getBoundingClientRect().top <= line && gChips[i]) act = gChips[i]; });
-    if (!act.classList.contains("on")) { gn.querySelectorAll("button").forEach((x) => x.classList.toggle("on", x === act)); }
   }, { passive: true });
 
   // تبديل العرض: الكعوب / الأغلفة
@@ -197,14 +207,14 @@
   let curQ = "";
   function filter() {
     const raw = $("q").value.trim(); curQ = norm(raw); let total = 0;
-    rows.forEach((r) => { if (r._top) { r.hidden = !!curQ; return; } let n = 0; r._items.forEach((it) => { const on = !curQ || it._q.includes(curQ); it._slot.hidden = !on; if (on) n++; }); total += n; r.hidden = !!curQ && !n; r._count.textContent = curQ ? en(n) + " من " + en(r._list.length) : en(r._list.length) + " " + plural(r._list.length, "book"); edge(r); });
+    rows.forEach((r) => { if (r._top) { r.hidden = !!curQ || curG != null; return; } const solo = curG != null && !curQ; r.classList.toggle("solo", solo && r._gi === curG); if (solo && r._gi !== curG) { r.hidden = true; return; } let n = 0; r._items.forEach((it) => { const on = !curQ || it._q.includes(curQ); it._slot.hidden = !on; if (on) n++; }); total += n; r.hidden = !!curQ && !n; r._count.textContent = curQ ? en(n) + " من " + en(r._list.length) : en(r._list.length) + " " + plural(r._list.length, "book"); edge(r); });
     $("bcNone").hidden = !curQ || total > 0;
     $("res2").hidden = !curQ; $("resN").textContent = ar(total); $("resQ").textContent = raw;
     $("sForm").classList.toggle("has", !!raw);
     $("gnav").hidden = !!curQ;
   }
   let qt;
-  $("q").addEventListener("input", () => { filter(); clearTimeout(qt); if ($("q").value.trim().length > 1) qt = setTimeout(() => { if ($("library").getBoundingClientRect().top > innerHeight * 0.55) goTo($("library")); }, 900); });
+  $("q").addEventListener("input", () => { if (curG != null && $("q").value.trim()) { curG = null; setActive(allChip); $("backAll").hidden = true; $("libHead").querySelector("h2").textContent = "خزانة الكتب"; } filter(); clearTimeout(qt); if ($("q").value.trim().length > 1) qt = setTimeout(() => { if ($("library").getBoundingClientRect().top > innerHeight * 0.55) goTo($("library")); }, 900); });
   $("sForm").addEventListener("submit", (e) => { e.preventDefault(); clearTimeout(qt); filter(); $("q").blur(); goTo($("library")); });
   $("qClear").onclick = () => { $("q").value = ""; filter(); $("q").focus(); };
   $("resClear").onclick = () => { $("q").value = ""; filter(); goTo($("library")); };
@@ -311,7 +321,7 @@
   })();
 
   // ===== التذييل =====
-  GROUPS.forEach((g, gi) => { const li = el("li"); const a = el("a", "", g.name); a.href = "#shelf-" + (gi + 1); a.onclick = (e) => { e.preventDefault(); if ($("q").value) { $("q").value = ""; filter(); } setActive(gChips[gi]); goTo($("shelf-" + (gi + 1))); }; li.appendChild(a); $("fCats").appendChild(li); });
+  GROUPS.forEach((g, gi) => { const li = el("li"); const a = el("a", "", g.name); a.href = "#shelf-" + (gi + 1); a.onclick = (e) => { e.preventDefault(); pickGroup(gi, true); }; li.appendChild(a); $("fCats").appendChild(li); });
   const foot = $("foot"); foot.appendChild(el("span", "hint", "اضغط على أي كتاب في الرف لتسحبه وتقرأه."));
   if (site.preparedDate) { const d = new Date(site.preparedDate + "T12:00:00"); const pr = el("div", "prep"); pr.innerHTML = "تاريخ الإعداد:<br>"; pr.appendChild(document.createTextNode(isNaN(d) ? site.preparedDate : fmtH2(d) + " — " + fmtG(d))); foot.insertBefore(pr, foot.querySelector(".hint")); }
 
@@ -365,6 +375,8 @@
   const io = "IntersectionObserver" in window ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" }) : null;
   document.querySelectorAll(".rv2").forEach((x) => (io ? io.observe(x) : x.classList.add("in")));
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { document.querySelectorAll(".spine").forEach(fitTitle); rows.forEach(edge); });
+  { const gi = groupFromHash(); if (gi != null) setTimeout(() => pickGroup(gi, false), 60); }
+  $("backAll").onclick = () => { if (history.state && history.state.shelf) history.back(); else pickGroup(null, true); };
   // فتح كتاب مباشرة: ‎#b/المعرّف
   const m = decodeURIComponent(location.hash).match(/^#b\/(.+)$/); if (m) { const b = books.find((x) => x.id === m[1]); if (b) openSheet(b, inGrp(grpOf(b) || GROUPS[0]), null); }
 })();

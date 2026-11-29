@@ -277,3 +277,15 @@ body.bc-home{ background:var(--t-bg); }
 @keyframes nudgeX{ 0%,100%{ transform:translateX(0); } 50%{ transform:translateX(-5px); } }
 @media (hover:none){ .bc-row.ovl:not(.open) .swipe-hint{ display:flex; } }
 .bc-row.open .row-more svg{ transform:none; }
+
+/* عرض مجموعة واحدة: رفّها وحده مفتوح بكل كتبه */
+.bc-row.solo .books{ flex-wrap:wrap; overflow:visible; row-gap:38px; justify-content:center;
+  background:repeating-linear-gradient(180deg, transparent 0, transparent calc(22px + var(--spine-h)), rgb(var(--t-accent-rgb)/.85) calc(22px + var(--spine-h)), rgb(var(--t-accent-rgb)/.85) calc(23.5px + var(--spine-h)), var(--t-primary-l) calc(23.5px + var(--spine-h)), var(--t-primary-d) calc(31px + var(--spine-h)), var(--wood) calc(38px + var(--spine-h)), transparent calc(38px + var(--spine-h)), transparent calc(38px + var(--spine-h) + 1px));
+  background-size:100% calc(38px + var(--spine-h)); margin:0 -6px; padding-inline:22px; }
+.bc-row.solo .bookend, .bc-row.solo .more-tile, .bc-row.solo .row-fade, .bc-row.solo .swipe-hint, .bc-row.solo .row-more{ display:none!important; }
+.bc-row.solo .bc-back{ padding-bottom:4px; }
+@media (min-width:1000px){ .bc-row.solo{ grid-column:1/-1; } }
+@media (max-width:640px){ .bc-row.solo{ --spine-h:124px; } .bc-row.solo .books{ padding-inline:8px; column-gap:10px; } .bc-row.solo .books.faces{ gap:38px 10px; } }
+.back-all{ display:inline-flex; align-items:center; gap:4px; margin-top:8px; border:0; background:transparent; color:var(--t-primary); font:inherit; font-size:14px; font-weight:700; cursor:pointer; padding:6px 2px; }
+.back-all svg{ width:17px; height:17px; }
+.back-all[hidden]{ display:none; }

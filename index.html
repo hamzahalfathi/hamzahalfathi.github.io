@@ -30,7 +30,7 @@
 <script>try{var _t=localStorage.getItem("lib-theme:"+location.pathname.replace(/[^/]*$/,""));if(_t){var _s=document.getElementById("lib-theme")||document.createElement("style");_s.id="lib-theme";_s.textContent=_t;if(!_s.parentNode)document.head.appendChild(_s)}}catch(e){}</script>
 <link rel="stylesheet" href="assets/style.css?v=54">
 <link rel="stylesheet" href="assets/home.css?v=55">
-<link rel="stylesheet" href="assets/shelf.css?v=8">
+<link rel="stylesheet" href="assets/shelf.css?v=9">
 <!-- PWA:START (يُولَّد تلقائياً: python3 tools/pwa.py) -->
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -132,7 +132,7 @@
 <section class="bc-sec" id="library" aria-labelledby="libH">
   <div class="wrap">
     <div class="bc-head rv2">
-      <div><div class="bc-kicker">رفوف المكتبة</div><h2 id="libH">خزانة الكتب</h2><p>كل رفّ مجموعة علمية، والكتب مرتبة كما أعدّها المؤلف.</p></div>
+      <div id="libHead"><div class="bc-kicker">رفوف المكتبة</div><h2 id="libH">خزانة الكتب</h2><p>كل رفّ مجموعة علمية، والكتب مرتبة كما أعدّها المؤلف.</p><button type="button" class="back-all" id="backAll" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>كل الرفوف</button></div>
       <div class="vtoggle" id="vtoggle" role="group" aria-label="طريقة العرض">
         <button type="button" data-v="faces" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="7" height="10" rx="1"/><rect x="13" y="3" width="7" height="10" rx="1"/><path d="M3 18h18"/></svg>الأغلفة</button>
         <button type="button" data-v="spines" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h3v16H5zM10 6h3v14h-3zM15.5 5.2l2.9-.8 3.6 14.8-2.9.8z"/></svg>الكعوب</button>
@@ -209,6 +209,6 @@
 </div>
 <div class="toast2" id="toast2" role="status" aria-live="polite"></div>
 <script src="assets/common.js?v=52"></script>
-<script src="assets/shelf.js?v=7"></script>
+<script src="assets/shelf.js?v=9"></script>
 </body>
 </html>
