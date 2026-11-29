@@ -109,6 +109,16 @@
    "category": "بناء طالب العلم وتكوين شخصيته"
   },
   {
+   "id": "b06",
+   "title": "أريد العلم ولكن",
+   "file": "books/book-06.pdf",
+   "cover": "covers/book-06.jpg",
+   "pages": 50,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "بناء طالب العلم وتكوين شخصيته"
+  },
+  {
    "id": "b07",
    "title": "عشرون خطأ للمبتدئين في الطلب",
    "file": "books/book-07.pdf",
@@ -144,6 +154,46 @@
    "file": "books/book-10.pdf",
    "cover": "covers/book-10.jpg",
    "pages": 47,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "القراءة والكتاب والتحصيل"
+  },
+  {
+   "id": "b11",
+   "title": "أربعون الحفظ والتحصيل من كلم السيد النبيل محمد ﷺ",
+   "file": "books/book-11.pdf",
+   "cover": "covers/book-11.jpg",
+   "pages": 54,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "القراءة والكتاب والتحصيل"
+  },
+  {
+   "id": "b13",
+   "title": "الخطوات الميسورة إلى الكتب الستة المشهورة",
+   "file": "books/book-13.pdf",
+   "cover": "covers/book-13.jpg",
+   "pages": 119,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "القراءة والكتاب والتحصيل"
+  },
+  {
+   "id": "b14",
+   "title": "إشراقات التربية المكتبية (همسات الدار)",
+   "file": "books/book-14.pdf",
+   "cover": "covers/book-14.jpg",
+   "pages": 66,
+   "date": "2026-11-29",
+   "added": "2026-11-29",
+   "category": "القراءة والكتاب والتحصيل"
+  },
+  {
+   "id": "b26",
+   "title": "المكتبة القرآنية",
+   "file": "books/book-26.pdf",
+   "cover": "covers/book-26.jpg",
+   "pages": 9,
    "date": "2026-11-29",
    "added": "2026-11-29",
    "category": "القراءة والكتاب والتحصيل"
