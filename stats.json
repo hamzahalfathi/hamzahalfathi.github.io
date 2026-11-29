@@ -1,17 +1,22 @@
 {
- "updated": "2026-11-29T17:54Z",
- "total": 39,
- "last28": 39,
+ "updated": "2026-11-29T19:00Z",
+ "total": 49,
+ "last28": 49,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 33
+   "count": 42
   },
   {
    "code": "EG",
    "name": "Egypt",
    "count": 2
+  },
+  {
+   "code": "AE",
+   "name": "United Arab Emirates",
+   "count": 1
   },
   {
    "code": "AM",
@@ -393,7 +398,7 @@
   ],
   [
    "2026-11-29",
-   39
+   49
   ]
  ],
  "pages": [
@@ -403,7 +408,15 @@
   },
   {
    "path": "/book/b05",
-   "count": 1
+   "count": 3
+  },
+  {
+   "path": "/book/b17",
+   "count": 2
+  },
+  {
+   "path": "/book/b10",
+   "count": 2
   },
   {
    "path": "/book/b02",
@@ -412,28 +425,20 @@
   {
    "path": "/book/b12",
    "count": 1
-  },
-  {
-   "path": "/book/b17",
-   "count": 1
-  },
-  {
-   "path": "/book/b10",
-   "count": 1
   }
  ],
  "refs": [
   {
    "id": "",
    "name": "",
-   "count": 28
+   "count": 31
   }
  ],
  "sizes": [
   {
    "id": "phone",
    "name": "",
-   "count": 36
+   "count": 46
   },
   {
    "id": "desktop",
