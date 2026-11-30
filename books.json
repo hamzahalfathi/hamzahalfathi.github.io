@@ -69,7 +69,8 @@
   "authorArt": {
    "name": "د. حَمْزَةُ بْنُ فَايِعٍ الْفَتْحِيُّ"
   },
-  "statsKey": "لوحة-3693"
+  "statsKey": "لوحة-3693",
+  "statsArabOnly": true
  },
  "books": [
   {
