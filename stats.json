@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-30T04:26Z",
- "total": 61,
- "last28": 61,
+ "updated": "2026-11-30T06:26Z",
+ "total": 67,
+ "last28": 67,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 52
+   "count": 56
   },
   {
    "code": "DZ",
@@ -36,6 +36,16 @@
   {
    "code": "CA",
    "name": "Canada",
+   "count": 1
+  },
+  {
+   "code": "NL",
+   "name": "Netherlands",
+   "count": 1
+  },
+  {
+   "code": "SY",
+   "name": "Syria",
    "count": 1
   },
   {
@@ -403,7 +413,7 @@
   ],
   [
    "2026-11-30",
-   7
+   13
   ]
  ],
  "pages": [
@@ -444,19 +454,24 @@
   {
    "id": "",
    "name": "",
-   "count": 36
+   "count": 40
   }
  ],
  "sizes": [
   {
    "id": "phone",
    "name": "",
-   "count": 57
+   "count": 61
+  },
+  {
+   "id": "tablet",
+   "name": "",
+   "count": 1
   },
   {
    "id": "desktop",
    "name": "",
-   "count": 4
+   "count": 5
   }
  ]
 }
