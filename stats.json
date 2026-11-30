@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-30T15:17Z",
- "total": 86,
- "last28": 86,
+ "updated": "2026-11-30T18:13Z",
+ "total": 89,
+ "last28": 89,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 75
+   "count": 78
   },
   {
    "code": "DZ",
@@ -413,7 +413,7 @@
   ],
   [
    "2026-11-30",
-   32
+   35
   ]
  ],
  "pages": [
@@ -438,16 +438,16 @@
    "count": 3
   },
   {
+   "path": "/book/b04",
+   "count": 2
+  },
+  {
    "path": "/book/b09",
    "count": 2
   },
   {
    "path": "/book/b10",
    "count": 2
-  },
-  {
-   "path": "/book/b04",
-   "count": 1
   },
   {
    "path": "/book/b11",
@@ -462,7 +462,7 @@
   {
    "id": "",
    "name": "",
-   "count": 47
+   "count": 50
   },
   {
    "id": "beacons.ai",
@@ -474,7 +474,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 80
+   "count": 83
   },
   {
    "id": "tablet",
