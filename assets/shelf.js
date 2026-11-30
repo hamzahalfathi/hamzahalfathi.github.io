@@ -361,7 +361,7 @@
       const ARAB = new Set(["SA","AE","KW","QA","BH","OM","YE","IQ","SY","JO","LB","PS","EG","SD","LY","TN","DZ","MA","MR","SO","DJ","KM"]);
       const arabOnly = !!site.statsArabOnly; // عرض الدول العربية فقط في الصفحة (اللوحة التفصيلية الخاصة تبقى بكل الدول)
       const list = (st && Array.isArray(st.countries) ? st.countries : []).filter((c) => c && c.code && c.count > 0 && (!arabOnly || ARAB.has(String(c.code).toUpperCase()))); if (!list.length) return;
-      if (arabOnly) { const sub = document.querySelector("#stCountryBox .st-sub"); if (sub) sub.textContent = "الزوار من الدول العربية"; }
+      if (arabOnly) { const sub = document.querySelector("#stCountryBox .st-sub"); if (sub) sub.hidden = true; }
       let names; try { names = new Intl.DisplayNames(["ar"], { type: "region" }); } catch (e) {}
       const sum = list.reduce((a, c) => a + c.count, 0); $("stCountries").textContent = en(list.length); $("stCountries").nextElementSibling.textContent = plural(list.length, "country") + (arabOnly ? " عربية" : ""); $("stCountriesChip").hidden = false;
       list.sort((a, b) => b.count - a.count).slice(0, 6).forEach((c, i) => { const li = document.createElement("li"); let nm = c.code; try { nm = (names && names.of(c.code.toUpperCase())) || c.name || c.code; } catch (e) { nm = c.name || c.code; } li.innerHTML = '<span class="cn"></span><span class="bar"><i></i></span><span class="cv" dir="ltr"></span>'; li.querySelector(".cn").textContent = nm; li.querySelector(".cv").textContent = Math.round((c.count / sum) * 100) + "%"; setTimeout(() => (li.querySelector("i").style.width = Math.max(3, Math.round((c.count / sum) * 100)) + "%"), 120 + i * 90); $("stCountryList").appendChild(li); });
