@@ -1,12 +1,17 @@
 {
- "updated": "2026-12-06T20:57Z",
- "total": 132,
- "last28": 132,
+ "updated": "2026-12-06T21:56Z",
+ "total": 137,
+ "last28": 137,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 116
+   "count": 119
+  },
+  {
+   "code": "MA",
+   "name": "Morocco",
+   "count": 4
   },
   {
    "code": "DZ",
@@ -21,11 +26,6 @@
   {
    "code": "FR",
    "name": "France",
-   "count": 2
-  },
-  {
-   "code": "MA",
-   "name": "Morocco",
    "count": 2
   },
   {
@@ -429,7 +429,7 @@
  "pages": [
   {
    "path": "/book/b07",
-   "count": 11
+   "count": 12
   },
   {
    "path": "/book/b17",
@@ -445,7 +445,7 @@
   },
   {
    "path": "/book/b09",
-   "count": 3
+   "count": 4
   },
   {
    "path": "/book/b05",
@@ -456,12 +456,12 @@
    "count": 3
   },
   {
-   "path": "/book/b04",
+   "path": "/book/b21",
    "count": 2
   },
   {
-   "path": "/book/b21",
-   "count": 1
+   "path": "/book/b04",
+   "count": 2
   },
   {
    "path": "/book/b11",
@@ -476,7 +476,7 @@
   {
    "id": "",
    "name": "",
-   "count": 77
+   "count": 79
   },
   {
    "id": "beacons.ai",
@@ -488,7 +488,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 125
+   "count": 130
   },
   {
    "id": "tablet",
