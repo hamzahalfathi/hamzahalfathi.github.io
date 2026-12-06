@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T10:59Z",
- "total": 123,
- "last28": 123,
+ "updated": "2026-12-06T20:00Z",
+ "total": 125,
+ "last28": 125,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 107
+   "count": 109
   },
   {
    "code": "DZ",
@@ -423,7 +423,7 @@
   ],
   [
    "2026-12-06",
-   2
+   4
   ]
  ],
  "pages": [
@@ -476,7 +476,7 @@
   {
    "id": "",
    "name": "",
-   "count": 71
+   "count": 73
   },
   {
    "id": "beacons.ai",
@@ -488,7 +488,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 116
+   "count": 118
   },
   {
    "id": "tablet",
