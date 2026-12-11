@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-11T01:48Z",
- "total": 154,
- "last28": 154,
+ "updated": "2026-12-11T03:47Z",
+ "total": 155,
+ "last28": 155,
  "countries": [
   {
    "code": "SA",
@@ -51,6 +51,11 @@
   {
    "code": "NL",
    "name": "Netherlands",
+   "count": 1
+  },
+  {
+   "code": "RU",
+   "name": "Russia",
    "count": 1
   },
   {
@@ -423,7 +428,7 @@
   ],
   [
    "2026-12-11",
-   0
+   1
   ]
  ],
  "pages": [
@@ -476,7 +481,7 @@
   {
    "id": "",
    "name": "",
-   "count": 90
+   "count": 91
   },
   {
    "id": "beacons.ai",
@@ -493,7 +498,7 @@
   {
    "id": "tablet",
    "name": "",
-   "count": 1
+   "count": 2
   },
   {
    "id": "desktop",
