@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-14T12:51Z",
- "total": 162,
- "last28": 162,
+ "updated": "2026-12-14T15:02Z",
+ "total": 163,
+ "last28": 163,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
-   "count": 143
+   "count": 144
   },
   {
    "code": "MA",
@@ -428,7 +428,7 @@
   ],
   [
    "2026-12-14",
-   2
+   3
   ]
  ],
  "pages": [
@@ -503,7 +503,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 9
+   "count": 10
   }
  ]
 }
