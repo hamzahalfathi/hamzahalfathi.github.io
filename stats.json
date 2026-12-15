@@ -1,12 +1,17 @@
 {
- "updated": "2026-12-15T01:48Z",
- "total": 163,
- "last28": 163,
+ "updated": "2026-12-15T10:08Z",
+ "total": 165,
+ "last28": 165,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
    "count": 144
+  },
+  {
+   "code": "EG",
+   "name": "Egypt",
+   "count": 4
   },
   {
    "code": "MA",
@@ -17,11 +22,6 @@
    "code": "DZ",
    "name": "Algeria",
    "count": 3
-  },
-  {
-   "code": "EG",
-   "name": "Egypt",
-   "count": 2
   },
   {
    "code": "FR",
@@ -428,7 +428,7 @@
   ],
   [
    "2026-12-15",
-   0
+   2
   ]
  ],
  "pages": [
@@ -438,7 +438,7 @@
   },
   {
    "path": "/book/b17",
-   "count": 8
+   "count": 9
   },
   {
    "path": "/book/b01",
@@ -486,14 +486,14 @@
   {
    "id": "beacons.ai",
    "name": "beacons.ai",
-   "count": 11
+   "count": 12
   }
  ],
  "sizes": [
   {
    "id": "phone",
    "name": "",
-   "count": 151
+   "count": 153
   },
   {
    "id": "tablet",
