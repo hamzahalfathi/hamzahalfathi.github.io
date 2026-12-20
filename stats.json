@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T01:00Z",
- "total": 165,
- "last28": 165,
+ "updated": "2026-12-20T22:52Z",
+ "total": 166,
+ "last28": 166,
  "countries": [
   {
    "code": "SA",
@@ -9,13 +9,13 @@
    "count": 144
   },
   {
-   "code": "EG",
-   "name": "Egypt",
-   "count": 4
-  },
-  {
    "code": "MA",
    "name": "Morocco",
+   "count": 5
+  },
+  {
+   "code": "EG",
+   "name": "Egypt",
    "count": 4
   },
   {
@@ -481,7 +481,7 @@
   {
    "id": "",
    "name": "",
-   "count": 94
+   "count": 95
   },
   {
    "id": "beacons.ai",
@@ -493,7 +493,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 153
+   "count": 154
   },
   {
    "id": "tablet",
