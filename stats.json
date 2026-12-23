@@ -1,12 +1,17 @@
 {
- "updated": "2026-12-23T01:10Z",
- "total": 170,
- "last28": 170,
+ "updated": "2026-12-23T21:46Z",
+ "total": 172,
+ "last28": 172,
  "countries": [
   {
    "code": "SA",
    "name": "Saudi Arabia",
    "count": 145
+  },
+  {
+   "code": "DZ",
+   "name": "Algeria",
+   "count": 5
   },
   {
    "code": "MA",
@@ -22,11 +27,6 @@
    "code": "FR",
    "name": "France",
    "count": 4
-  },
-  {
-   "code": "DZ",
-   "name": "Algeria",
-   "count": 3
   },
   {
    "code": "AE",
@@ -433,7 +433,7 @@
   ],
   [
    "2026-12-23",
-   1
+   3
   ]
  ],
  "pages": [
@@ -454,12 +454,12 @@
    "count": 5
   },
   {
-   "path": "/book/b02",
+   "path": "/book/b09",
    "count": 5
   },
   {
-   "path": "/book/b09",
-   "count": 4
+   "path": "/book/b02",
+   "count": 5
   },
   {
    "path": "/book/b10",
@@ -491,7 +491,7 @@
   {
    "id": "beacons.ai",
    "name": "beacons.ai",
-   "count": 13
+   "count": 14
   },
   {
    "id": "Google",
@@ -513,7 +513,7 @@
   {
    "id": "desktop",
    "name": "",
-   "count": 10
+   "count": 12
   }
  ]
 }
