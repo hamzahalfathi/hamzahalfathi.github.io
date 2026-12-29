@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29T11:52Z",
- "total": 187,
- "last28": 130,
+ "updated": "2026-12-29T20:46Z",
+ "total": 189,
+ "last28": 132,
  "countries": [
   {
    "code": "SA",
@@ -34,6 +34,16 @@
    "count": 2
   },
   {
+   "code": "NL",
+   "name": "Netherlands",
+   "count": 2
+  },
+  {
+   "code": "US",
+   "name": "United States",
+   "count": 2
+  },
+  {
    "code": "AM",
    "name": "Armenia",
    "count": 1
@@ -54,11 +64,6 @@
    "count": 1
   },
   {
-   "code": "NL",
-   "name": "Netherlands",
-   "count": 1
-  },
-  {
    "code": "RU",
    "name": "Russia",
    "count": 1
@@ -66,11 +71,6 @@
   {
    "code": "SY",
    "name": "Syria",
-   "count": 1
-  },
-  {
-   "code": "US",
-   "name": "United States",
    "count": 1
   }
  ],
@@ -433,7 +433,7 @@
   ],
   [
    "2026-12-29",
-   4
+   6
   ]
  ],
  "pages": [
@@ -486,7 +486,7 @@
   {
    "id": "",
    "name": "",
-   "count": 109
+   "count": 111
   },
   {
    "id": "beacons.ai",
@@ -503,7 +503,7 @@
   {
    "id": "phone",
    "name": "",
-   "count": 170
+   "count": 172
   },
   {
    "id": "tablet",
